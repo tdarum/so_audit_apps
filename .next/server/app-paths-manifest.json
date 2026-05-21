@@ -1,0 +1,8 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/stock-opname/page": "app/stock-opname/page.js",
+  "/collateral/[sbgId]/page": "app/collateral/[sbgId]/page.js",
+  "/ia-audit/[sessionId]/page": "app/ia-audit/[sessionId]/page.js",
+  "/risk/page": "app/risk/page.js",
+  "/audit-trail/page": "app/audit-trail/page.js"
+}
